@@ -3963,5 +3963,41 @@
     "music": "clip-01-cozy.mp3",
     "duration_s": 5.6,
     "status": "posted"
+  },
+  {
+    "date": "2026-11-29",
+    "format": "chat",
+    "category": "impulsive life changes (hair, moving cities, quitting, rebrands)",
+    "hook_text": "a pixie cut is a personality reset",
+    "punchline": "mum's concern is temporary. pixie cut energy is forever",
+    "variant": "fast-a",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 4.57,
+    "status": "posted"
+  },
+  {
+    "date": "2026-11-29",
+    "format": "preview",
+    "category": "girl math — a purchase being justified",
+    "hook_text": "i bought a coat for $340 but it was 30% off",
+    "punchline": "the coat didn't cost $340. not buying it did. you protected yourself financially 📈",
+    "variant": "fast-a",
+    "background": "app-ui",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 6.57,
+    "status": "posted"
+  },
+  {
+    "date": "2026-11-29",
+    "format": "mascot",
+    "category": "situationship / texting-him-back logic",
+    "hook_text": "typing bubble = he's in his feelings",
+    "punchline": "let him cook. the fourth draft is always the honest one",
+    "variant": "fast-a-rig",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.6,
+    "status": "posted"
   }
 ]
