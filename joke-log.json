@@ -3999,5 +3999,41 @@
     "music": "clip-01-cozy.mp3",
     "duration_s": 5.6,
     "status": "posted"
+  },
+  {
+    "date": "2026-11-30",
+    "format": "chat",
+    "category": "2am decisions and self-sabotage-as-self-care",
+    "hook_text": "rearranging furniture at midnight is therapy",
+    "punchline": "new couch placement, new her. interior design did that.",
+    "variant": "fast-a",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.17,
+    "status": "posted"
+  },
+  {
+    "date": "2026-11-30",
+    "format": "preview",
+    "category": "situationship / texting-him-back logic",
+    "hook_text": "he watched my story but hasn't texted in 6 days",
+    "punchline": "the case is closed. exhibit A through F are right there in your analytics 📊",
+    "variant": "fast-a",
+    "background": "app-ui",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 6.57,
+    "status": "posted"
+  },
+  {
+    "date": "2026-11-30",
+    "format": "mascot",
+    "category": "impulsive life changes (hair, moving cities, quitting, rebrands)",
+    "hook_text": "a rebrand needs a new plant. obviously.",
+    "punchline": "the flat didn't need updating. you outgrew it. there's a difference.",
+    "variant": "fast-a-rig",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.6,
+    "status": "posted"
   }
 ]
