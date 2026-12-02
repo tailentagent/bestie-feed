@@ -4071,5 +4071,41 @@
     "music": "clip-01-cozy.mp3",
     "duration_s": 4.9,
     "status": "posted"
+  },
+  {
+    "date": "2026-12-02",
+    "format": "chat",
+    "category": "how hard can it be",
+    "hook_text": "she's starting an LLC. today.",
+    "punchline": "the business plan can come second. the energy comes first",
+    "variant": "fast-a",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.17,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-02",
+    "format": "preview",
+    "category": "2am decisions and self-sabotage-as-self-care",
+    "hook_text": "it's 1am and i want to redecorate my entire bedroom",
+    "punchline": "sleep in a room you're obsessed with or don't sleep at all 🛏️",
+    "variant": "fast-a",
+    "background": "app-ui",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 6.57,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-02",
+    "format": "mascot",
+    "category": "girl math — a purchase being justified",
+    "hook_text": "free shipping threshold is a savings plan",
+    "punchline": "you didn't impulse buy. you hit your minimum investment threshold",
+    "variant": "fast-a-rig",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 4.9,
+    "status": "posted"
   }
 ]
