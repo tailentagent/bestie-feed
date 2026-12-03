@@ -4107,5 +4107,41 @@
     "music": "clip-01-cozy.mp3",
     "duration_s": 4.9,
     "status": "posted"
+  },
+  {
+    "date": "2026-12-03",
+    "format": "chat",
+    "category": "family & friendship chaos",
+    "hook_text": "the group chat audit was necessary",
+    "punchline": "they're not blocked. they're in a waiting period for a potential relaunch 📋",
+    "variant": "fast-a",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.17,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-03",
+    "format": "preview",
+    "category": "girl math — a purchase being justified",
+    "hook_text": "i bought a planner for january but it's still december",
+    "punchline": "this isn't early. this is a future investment with a 31-day head start 📅",
+    "variant": "fast-a",
+    "background": "app-ui",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 6.57,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-03",
+    "format": "mascot",
+    "category": "2am decisions and self-sabotage-as-self-care",
+    "hook_text": "the spreadsheet at 2am found her calling",
+    "punchline": "you didn't spiral. you delivered a TED talk to yourself",
+    "variant": "fast-a-rig",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.6,
+    "status": "posted"
   }
 ]
