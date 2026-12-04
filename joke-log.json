@@ -4143,5 +4143,41 @@
     "music": "clip-01-cozy.mp3",
     "duration_s": 5.6,
     "status": "posted"
+  },
+  {
+    "date": "2026-12-04",
+    "format": "chat",
+    "category": "situationship / texting-him-back logic",
+    "hook_text": "posting that photo is a silent negotiation",
+    "punchline": "the ball is in his court and the photo is exhibit A",
+    "variant": "fast-a",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.17,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-04",
+    "format": "preview",
+    "category": "family & friendship chaos",
+    "hook_text": "my friend keeps giving me unsolicited life advice",
+    "punchline": "next time just say 'i'll think about it' and then don't 🤍",
+    "variant": "fast-a",
+    "background": "app-ui",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 6.57,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-04",
+    "format": "mascot",
+    "category": "how hard can it be",
+    "hook_text": "two videos in. she's a florist now.",
+    "punchline": "you're not behind. you're just about to massively undercut them 🌸",
+    "variant": "fast-a-rig",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.6,
+    "status": "posted"
   }
 ]
