@@ -4179,5 +4179,41 @@
     "music": "clip-01-cozy.mp3",
     "duration_s": 5.6,
     "status": "posted"
+  },
+  {
+    "date": "2026-12-05",
+    "format": "chat",
+    "category": "family & friendship chaos",
+    "hook_text": "the group gift spreadsheet is a power move",
+    "punchline": "you didn't take over. you accepted a leadership role nobody else wanted 📋",
+    "variant": "fast-a",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.17,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-05",
+    "format": "preview",
+    "category": "situationship / texting-him-back logic",
+    "hook_text": "should i text him first or wait for him to text me",
+    "punchline": "text him. collect the data. you can't make decisions with no evidence 🔍",
+    "variant": "fast-a",
+    "background": "app-ui",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 6.57,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-05",
+    "format": "mascot",
+    "category": "2am decisions and self-sabotage-as-self-care",
+    "hook_text": "2am sourdough starter is self-care",
+    "punchline": "this isn't impulsive. this is a 7-day character arc with carbs 🍞",
+    "variant": "fast-a-rig",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.6,
+    "status": "posted"
   }
 ]
