@@ -4359,5 +4359,41 @@
     "music": "clip-01-cozy.mp3",
     "duration_s": 5.6,
     "status": "posted"
+  },
+  {
+    "date": "2026-12-11",
+    "format": "chat",
+    "category": "impulsive life changes (hair, moving cities, quitting, rebrands)",
+    "hook_text": "moving cities in january is free",
+    "punchline": "new city doesn't know your old decisions. she's already thriving",
+    "variant": "fast-a",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.17,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-11",
+    "format": "preview",
+    "category": "girl math — a purchase being justified",
+    "hook_text": "i bought a gift for myself while christmas shopping",
+    "punchline": "you didn't treat yourself. you hit the free shipping minimum with your own gift 📦",
+    "variant": "fast-a",
+    "background": "app-ui",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 6.57,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-11",
+    "format": "mascot",
+    "category": "situationship / texting-him-back logic",
+    "hook_text": "left on read is data. analyze it.",
+    "punchline": "post something better than his meme and let him sit with that",
+    "variant": "fast-a-rig",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 4.9,
+    "status": "posted"
   }
 ]
