@@ -4427,5 +4427,41 @@
     "hook_text": null,
     "punchline": null,
     "status": "skipped_generation"
+  },
+  {
+    "date": "2026-12-13",
+    "format": "chat",
+    "category": "how hard can it be",
+    "hook_text": "watched three videos. she's a ceramicist.",
+    "punchline": "you're not a beginner. you're a ceramicist in pre-launch 🏺",
+    "variant": "fast-a",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.17,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-13",
+    "format": "preview",
+    "category": "impulsive life changes (hair, moving cities, quitting, rebrands)",
+    "hook_text": "is it weird to cut my own hair the night before christmas",
+    "punchline": "new layers, new narrative. she walked in as one person and left as the protagonist 🌟",
+    "variant": "fast-a",
+    "background": "app-ui",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 6.57,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-13",
+    "format": "mascot",
+    "category": "situationship / texting-him-back logic",
+    "hook_text": "he triple-tapped by accident. study it.",
+    "punchline": "don't text him. let him sit in the crime scene he made",
+    "variant": "fast-a-rig",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.6,
+    "status": "posted"
   }
 ]
