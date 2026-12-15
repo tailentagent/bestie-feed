@@ -4495,5 +4495,41 @@
     "hook_text": null,
     "punchline": null,
     "status": "skipped_generation"
+  },
+  {
+    "date": "2026-12-15",
+    "format": "chat",
+    "category": "girl math — a purchase being justified",
+    "hook_text": "the candle is basically a utility bill",
+    "punchline": "you didn't buy a candle. you invested in ambience per square foot 📊",
+    "variant": "fast-a",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.17,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-15",
+    "format": "preview",
+    "category": "situationship / texting-him-back logic",
+    "hook_text": "he texted 'hey' after two weeks of nothing",
+    "punchline": "when you do reply, one sentence. casual. like you almost didn't see it 🌙",
+    "variant": "fast-a",
+    "background": "app-ui",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 6.57,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-15",
+    "format": "mascot",
+    "category": "how hard can it be",
+    "hook_text": "watched two videos. she's a tax lady.",
+    "punchline": "you watched two videos. you're basically a tax professional now",
+    "variant": "fast-a-rig",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.6,
+    "status": "posted"
   }
 ]
