@@ -4531,5 +4531,41 @@
     "music": "clip-01-cozy.mp3",
     "duration_s": 5.6,
     "status": "posted"
+  },
+  {
+    "date": "2026-12-16",
+    "format": "chat",
+    "category": "2am decisions and self-sabotage-as-self-care",
+    "hook_text": "the online cart at 1am is research",
+    "punchline": "if it's still in the cart by morning it was always yours",
+    "variant": "fast-a",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.17,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-16",
+    "format": "preview",
+    "category": "girl math — a purchase being justified",
+    "hook_text": "is $90 too much for a planner i'll use every day",
+    "punchline": "a $90 planner is not a splurge. it's a 24-cent-a-day productivity system 📊",
+    "variant": "fast-a",
+    "background": "app-ui",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.83,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-16",
+    "format": "mascot",
+    "category": "situationship / texting-him-back logic",
+    "hook_text": "he texted first. don't be normal.",
+    "punchline": "let him wonder if you're somewhere better. you are",
+    "variant": "fast-a-rig",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.6,
+    "status": "posted"
   }
 ]
