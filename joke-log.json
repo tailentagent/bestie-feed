@@ -4567,5 +4567,41 @@
     "music": "clip-01-cozy.mp3",
     "duration_s": 5.6,
     "status": "posted"
+  },
+  {
+    "date": "2026-12-17",
+    "format": "chat",
+    "category": "2am decisions and self-sabotage-as-self-care",
+    "hook_text": "starting a sourdough at midnight",
+    "punchline": "she went to bed a person and woke up a baker. that's character development",
+    "variant": "fast-a",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.17,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-17",
+    "format": "preview",
+    "category": "family & friendship chaos",
+    "hook_text": "my aunt just asked what my 5 year plan is at dinner",
+    "punchline": "tell her the five year plan is to stop answering this question 📋",
+    "variant": "fast-a",
+    "background": "app-ui",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 6.57,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-17",
+    "format": "mascot",
+    "category": "girl math — a purchase being justified",
+    "hook_text": "returns are income. this is just accounting.",
+    "punchline": "this isn't spending. it's portfolio diversification.",
+    "variant": "fast-a-rig",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.6,
+    "status": "posted"
   }
 ]
