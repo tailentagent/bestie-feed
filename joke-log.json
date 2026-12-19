@@ -4639,5 +4639,41 @@
     "music": "clip-01-cozy.mp3",
     "duration_s": 5.6,
     "status": "posted"
+  },
+  {
+    "date": "2026-12-19",
+    "format": "chat",
+    "category": "how hard can it be",
+    "hook_text": "she's basically a florist now",
+    "punchline": "you're not doing the flowers. you're debuting your floral direction 🌸",
+    "variant": "fast-a",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 5.17,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-19",
+    "format": "preview",
+    "category": "girl math — a purchase being justified",
+    "hook_text": "spent $200 on skincare but it's cheaper than therapy right",
+    "punchline": "this isn't skincare. it's mental health infrastructure 📊",
+    "variant": "fast-a",
+    "background": "app-ui",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 6.57,
+    "status": "posted"
+  },
+  {
+    "date": "2026-12-19",
+    "format": "mascot",
+    "category": "family & friendship chaos",
+    "hook_text": "she's not nosy. she's your PR team.",
+    "punchline": "you don't have a mum problem. you have an unsolicited publicist",
+    "variant": "fast-a-rig",
+    "background": "brand-motion",
+    "music": "clip-01-cozy.mp3",
+    "duration_s": 4.9,
+    "status": "posted"
   }
 ]
