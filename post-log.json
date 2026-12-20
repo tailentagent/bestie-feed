@@ -1,0 +1,42 @@
+[
+  {
+    "slot": "2026-12-23T05:30:00.000Z",
+    "slot_local": "Wed 2026-12-23 16:30",
+    "format": "character",
+    "created_at": "2026-12-20T18:26:53.322Z",
+    "draft": true,
+    "joke": {
+      "trend_id": "evergreen",
+      "joke_type": "girl_math",
+      "punchline": "returning it means i technically made $84 today",
+      "beat": "that's called income.",
+      "mood": "deadpan",
+      "caption": "girl math is just economics but make it work for us. the refund goes straight to the next thing, obviously.",
+      "hashtags": [
+        "#girllogic",
+        "#bestie",
+        "#girlmath",
+        "#returningisearning",
+        "#unhinged"
+      ]
+    },
+    "trend": {
+      "id": "evergreen"
+    },
+    "clip": "hair_twirl_bored",
+    "variant": "v4-a",
+    "music": "clip-01-cozy.mp3",
+    "length_s": 5.67,
+    "buffer": {
+      "instagram": {
+        "postId": "6b281e08544619e1602b9275",
+        "ai_flag": true
+      },
+      "tiktok": {
+        "postId": "6b281e090a2e7b2b4289d034",
+        "ai_flag": true
+      }
+    },
+    "status": "draft"
+  }
+]
