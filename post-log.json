@@ -38,5 +38,55 @@
       }
     },
     "status": "draft"
+  },
+  {
+    "slot": "2026-12-25T05:30:00.000Z",
+    "slot_local": "Fri 2026-12-25 16:30",
+    "format": "chat",
+    "created_at": "2026-12-23T23:00:04.226Z",
+    "joke": {
+      "category": "situationship / texting-him-back logic",
+      "hook_text": "read receipts on is a power move, actually",
+      "messages": [
+        {
+          "sender": "user",
+          "text": "i turned read receipts on so he can see i'm leaving him on read"
+        },
+        {
+          "sender": "bestie",
+          "text": "that's not petty. that's a notification system"
+        },
+        {
+          "sender": "bestie",
+          "text": "he knows you saw it. he knows you chose something better. that's information"
+        },
+        {
+          "sender": "bestie",
+          "text": "you're not ignoring him. you're giving him a live update on his priority level"
+        }
+      ],
+      "caption": "fully transparent. completely unbothered. bestie's in the bio 💌",
+      "hashtags": [
+        "#girllogic",
+        "#bestie",
+        "#situationship",
+        "#readreceipts",
+        "#unbothered"
+      ]
+    },
+    "variant": "fast-a",
+    "music": "clip-01-cozy.mp3",
+    "length_s": 5.17,
+    "buffer": {
+      "instagram": {
+        "postId": "6b2c5297a67e7d5caa572636",
+        "ai_flag": true
+      },
+      "tiktok": {
+        "postId": "6b2c5298cf4001168b3c2ad6",
+        "ai_flag": true
+      }
+    },
+    "status": "scheduled"
   }
 ]
