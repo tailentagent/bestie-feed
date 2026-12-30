@@ -145,5 +145,12 @@
       }
     },
     "status": "scheduled"
+  },
+  {
+    "slot": "2027-01-01T05:30:00.000Z",
+    "slot_local": "Fri 2027-01-01 16:30",
+    "format": "character",
+    "created_at": "2026-12-30T23:00:10.128Z",
+    "status": "skipped_generation"
   }
 ]
