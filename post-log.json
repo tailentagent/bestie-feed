@@ -87,7 +87,18 @@
         "ai_flag": true
       }
     },
-    "status": "scheduled"
+    "status": "scheduled",
+    "metrics": {
+      "pulled_at": "2027-01-01T23:00:05.699Z",
+      "instagram": {
+        "value": 47,
+        "metric_used": "views"
+      },
+      "tiktok": {
+        "value": 191,
+        "metric_used": "views"
+      }
+    }
   },
   {
     "slot": "2026-12-26T08:00:00.000Z",
